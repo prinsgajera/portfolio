@@ -34,7 +34,7 @@ export default function AnimatedHeading({
       opacity: 1,
       transition: {
         duration: 0.6,
-        ease: [0.16, 1, 0.3, 1],
+        ease: [0.16, 1, 0.3, 1] as const,
       },
     },
   };
@@ -47,7 +47,7 @@ export default function AnimatedHeading({
       transition: {
         duration: 0.8,
         delay: 0.2,
-        ease: [0.16, 1, 0.3, 1],
+        ease: [0.16, 1, 0.3, 1] as const,
       },
     },
   };
